@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50 Sites que o Google não quer que você saiba</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --bg: #f4f7f6;
+            --card-bg: #ffffff;
+            --text: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 15px 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--accent);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+        }
+
+        .number {
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: #999;
+            margin-bottom: 5px;
+        }
+
+        .site-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 8px;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .site-name:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .description {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.5rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>50 Sites que o Google não quer que você saiba</h1>
+            <p>A internet é muito maior do que o Google mostra pra você.</p>
+        </header>
+
+        <div class="grid">
+            <!-- Coluna 1 -->
+            <div class="card">
+                <span class="number">01</span>
+                <a href="https://12ft.io" target="_blank" class="site-name">12ft.io</a>
+                <span class="description">Pula o paywall de notícias e artigos</span>
+            </div>
+            <div class="card">
+                <span class="number">02</span>
+                <a href="https://libgen.is" target="_blank" class="site-name">libgen.is</a>
+                <span class="description">Milhões de livros gratuitos</span>
+            </div>
+            <div class="card">
+                <span class="number">03</span>
+                <a href="https://alternativeto.net" target="_blank" class="site-name">alternativeto.net</a>
+                <span class="description">Encontre alternativas aos apps</span>
+            </div>
+            <div class="card">
+                <span class="number">04</span>
+                <a href="https://sci-hub.se" target="_blank" class="site-name">sci-hub.se</a>
+                <span class="description">Encontre artigos científicos</span>
+            </div>
+            <div class="card">
+                <span class="number">05</span>
+                <a href="https://justwatch.com" target="_blank" class="site-name">justwatch.com</a>
+                <span class="description">Saiba onde assistir cada filme/série</span>
+            </div>
+            <div class="card">
+                <span class="number">06</span>
+                <a href="https://archive.org" target="_blank" class="site-name">archive.org</a>
+                <span class="description">Acervo e sites antigos</span>
+            </div>
+            <div class="card">
+                <span class="number">07</span>
+                <a href="https://gutenberg.org" target="_blank" class="site-name">gutenberg.org</a>
+                <span class="description">70.000 livros clássicos</span>
+            </div>
+            <div class="card">
+                <span class="number">08</span>
+                <a href="https://pdfdrive.com" target="_blank" class="site-name">pdfdrive.com</a>
+                <span class="description">Downloads de PDFs gratuitos</span>
+            </div>
+            <div class="card">
+                <span class="number">09</span>
+                <a href="https://openculture.com" target="_blank" class="site-name">openculture.com</a>
+                <span class="description">Cursos gratuitos de faculdades</span>
+            </div>
+            <div class="card">
+                <span class="number">10</span>
+                <a href="https://wolframalpha.com" target="_blank" class="site-name">wolframalpha.com</a>
+                <span class="description">Resolve problemas de exatas</span>
+            </div>
+            <div class="card">
+                <span class="number">11</span>
+                <a href="https://photopea.com" target="_blank" class="site-name">photopea.com</a>
+                <span class="description">Editor de imagens grátis no navegador</span>
+            </div>
+            <div class="card">
+                <span class="number">12</span>
+                <a href="https://squoosh.app" target="_blank" class="site-name">squoosh.app</a>
+                <span class="description">Comprimir imagens sem perder qualidade</span>
+            </div>
+            <div class="card">
+                <span class="number">13</span>
+                <a href="https://remove.bg" target="_blank" class="site-name">remove.bg</a>
+                <span class="description">Remove o fundo de imagens</span>
+            </div>
+            <div class="card">
+                <span class="number">14</span>
+                <a href="https://cleanup.pictures" target="_blank" class="site-name">cleanup.pictures</a>
+                <span class="description">Remove objetos de fotos</span>
+            </div>
+            <div class="card">
+                <span class="number">15</span>
+                <a href="https://unscreen.com" target="_blank" class="site-name">unscreen.com</a>
+                <span class="description">Remova o fundo de vídeos online</span>
+            </div>
+            <div class="card">
+                <span class="number">16</span>
+                <a href="https://carbon.now.sh" target="_blank" class="site-name">carbon.now.sh</a>
+                <span class="description">Crie imagens de código</span>
+            </div>
+            <div class="card">
+                <span class="number">17</span>
+                <a href="https://ray.so" target="_blank" class="site-name">ray.so</a>
+                <span class="description">Transforme seu código em fotos com estilo</span>
+            </div>
+
+            <!-- Coluna 2 -->
+            <div class="card">
+                <span class="number">18</span>
+                <a href="#" target="_blank" class="site-name">@tintelefoneofficial</a>
+                <span class="description">Aprenda a jogar no celular (Instagram)</span>
+            </div>
+            <div class="card">
+                <span class="number">19</span>
+                <a href="https://theresanaiforthat.com" target="_blank" class="site-name">theresanaiforthat.com</a>
+                <span class="description">Mais de 20.000 Inteligências Artificiais</span>
+            </div>
+            <div class="card">
+                <span class="number">20</span>
+                <a href="#" target="_blank" class="site-name">sm.com</a>
+                <span class="description">Cursos online sem precisar</span>
+            </div>
+            <div class="card">
+                <span class="number">21</span>
+                <a href="https://haveibeenpwned.com" target="_blank" class="site-name">haveibeenpwned.com</a>
+                <span class="description">Verifique se seus dados vazaram</span>
+            </div>
+            <div class="card">
+                <span class="number">22</span>
+                <a href="https://virustotal.com" target="_blank" class="site-name">virustotal.com</a>
+                <span class="description">Escaneie arquivos e links em 70 antivírus</span>
+            </div>
+            <div class="card">
+                <span class="number">23</span>
+                <a href="https://privnote.com" target="_blank" class="site-name">privnote.com</a>
+                <span class="description">Envie notas e mensagens que se autodestroem</span>
+            </div>
+            <div class="card">
+                <span class="number">24</span>
+                <a href="https://temp-mail.org" target="_blank" class="site-name">temp-mail.org</a>
+                <span class="description">Email temporário e descartável</span>
+            </div>
+            <div class="card">
+                <span class="number">25</span>
+                <a href="https://file.io" target="_blank" class="site-name">file.io</a>
+                <span class="description">Compartilhamento de arquivos anônimos e criptografados</span>
+            </div>
+            <div class="card">
+                <span class="number">26</span>
+                <a href="https://archive.ph" target="_blank" class="site-name">archive.ph</a>
+                <span class="description">Salve e acesse qualquer página (contorna paywall)</span>
+            </div>
+            <div class="card">
+                <span class="number">27</span>
+                <a href="https://similarsites.com" target="_blank" class="site-name">similarsites.com</a>
+                <span class="description">Encontre sites semelhantes e similares</span>
+            </div>
+            <div class="card">
+                <span class="number">28</span>
+                <a href="https://radio.garden" target="_blank" class="site-name">radio.garden</a>
+                <span class="description">Ouça rádios de qualquer lugar do mundo</span>
+            </div>
+            <div class="card">
+                <span class="number">29</span>
+                <a href="https://everynoise.com" target="_blank" class="site-name">everynoise.com</a>
+                <span class="description">Descubra e explore todos os estilos e gêneros musicais</span>
+            </div>
+            <div class="card">
+                <span class="number">30</span>
+                <a href="https://tunefind.com" target="_blank" class="site-name">tunefind.com</a>
+                <span class="description">Encontre músicas de séries, filmes e jogos</span>
+            </div>
+            <div class="card">
+                <span class="number">31</span>
+                <a href="https://musicforprogramming.net" target="_blank" class="site-name">musicforprogramming.net</a>
+                <span class="description">Músicas instrumentais para programar</span>
+            </div>
+            <div class="card">
+                <span class="number">32</span>
+                <a href="https://mynoise.net" target="_blank" class="site-name">mynoise.net</a>
+                <span class="description">Ouvir barulhos e sons ambientes para relaxar</span>
+            </div>
+            <div class="card">
+                <span class="number">33</span>
+                <a href="https://coffitivity.com" target="_blank" class="site-name">coffitivity.com</a>
+                <span class="description">Aumente a produtividade com sons de cafeteria</span>
+            </div>
+            <div class="card">
+                <span class="number">34</span>
+                <a href="https://elicit.com" target="_blank" class="site-name">elicit.com</a>
+                <span class="description">Analise artigos acadêmicos com IA</span>
+            </div>
+
+            <!-- Coluna 3 -->
+            <div class="card">
+                <span class="number">35</span>
+                <a href="https://connectedpapers.com" target="_blank" class="site-name">connectedpapers.com</a>
+                <span class="description">Mapeamento visual de artigos científicos</span>
+            </div>
+            <div class="card">
+                <span class="number">36</span>
+                <a href="https://semanticscholar.org" target="_blank" class="site-name">semanticscholar.org</a>
+                <span class="description">Pesquisa acadêmica científica grátis</span>
+            </div>
+            <div class="card">
+                <span class="number">37</span>
+                <a href="https://sci-hub.com" target="_blank" class="site-name">sci-hub.com</a>
+                <span class="description">Encontre e baixe artigos científicos</span>
+            </div>
+            <div class="card">
+                <span class="number">38</span>
+                <a href="https://summarize.tech" target="_blank" class="site-name">summarize.tech</a>
+                <span class="description">Resumos rápidos de vídeos do YouTube</span>
+            </div>
+            <div class="card">
+                <span class="number">39</span>
+                <a href="https://phind.com" target="_blank" class="site-name">phind.com</a>
+                <span class="description">Buscador focado em programação</span>
+            </div>
+            <div class="card">
+                <span class="number">40</span>
+                <a href="https://regex101.com" target="_blank" class="site-name">regex101.com</a>
+                <span class="description">Teste, explique e aprenda expressões regulares</span>
+            </div>
+            <div class="card">
+                <span class="number">41</span>
+                <a href="https://codebeautify.org" target="_blank" class="site-name">codebeautify.org</a>
+                <span class="description">Formate e limpe código</span>
+            </div>
+            <div class="card">
+                <span class="number">42</span>
+                <a href="https://jsonformatter.org" target="_blank" class="site-name">jsonformatter.org</a>
+                <span class="description">Formate e valide arquivos JSON</span>
+            </div>
+            <div class="card">
+                <span class="number">43</span>
+                <a href="https://jsonsformatter.org" target="_blank" class="site-name">jsonsformatter.org</a>
+                <span class="description">(Repetido na imagem) Formate e valide arquivos JSON</span>
+            </div>
+            <div class="card">
+                <span class="number">44</span>
+                <a href="https://explainshell.com" target="_blank" class="site-name">explainshell.com</a>
+                <span class="description">Explica comandos de terminal</span>
+            </div>
+            <div class="card">
+                <span class="number">45</span>
+                <a href="https://rain.trip.io" target="_blank" class="site-name">rain.trip.io</a>
+                <span class="description">Ferramenta gratuita para criar imagens</span>
+            </div>
+            <div class="card">
+                <span class="number">46</span>
+                <a href="https://downvioter.com" target="_blank" class="site-name">downvioter.com</a>
+                <span class="description">Baixe vídeos e áudios do YouTube</span>
+            </div>
+            <div class="card">
+                <span class="number">47</span>
+                <a href="https://tinywow.com" target="_blank" class="site-name">tinywow.com</a>
+                <span class="description">Ferramentas gratuitas PDF, vídeo e imagem</span>
+            </div>
+            <div class="card">
+                <span class="number">48</span>
+                <a href="https://fast.com" target="_blank" class="site-name">fast.com</a>
+                <span class="description">Teste a velocidade da sua internet</span>
+            </div>
+            <div class="card">
+                <span class="number">49</span>
+                <a href="https://ilovepdf.com" target="_blank" class="site-name">ilovepdf.com</a>
+                <span class="description">Edite e converta PDFs grátis</span>
+            </div>
+            <div class="card">
+                <span class="number">50</span>
+                <a href="https://10minutemail.com" target="_blank" class="site-name">10minutemail.com</a>
+                <span class="description">Caixa de e-mail descartável que expira em 10 minutos</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
