@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise Completa - PL 1024/2020 e Emendas</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --danger-color: #e74c3c;
+            --warning-color: #f39c12;
+            --bg-color: #f9f9f9;
+            --text-color: #333;
+            --border-color: #ddd;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            text-align: center;
+            border-bottom: 3px solid var(--danger-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-weight: bold;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .alliance-banner {
+            text-align: center;
+            background-color: #e8f4f8;
+            border: 1px solid var(--secondary-color);
+            padding: 10px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* ESTILO DAS ABAS (BOTÕES) */
+        .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            border-bottom: 2px solid var(--border-color);
+            margin-bottom: 20px;
+            gap: 5px;
+        }
+
+        .tab-btn {
+            background-color: #f1f1f1;
+            border: 1px solid var(--border-color);
+            border-bottom: none;
+            outline: none;
+            cursor: pointer;
+            padding: 12px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            color: #555;
+            border-radius: 8px 8px 0 0;
+            transition: 0.3s;
+        }
+
+        .tab-btn:hover {
+            background-color: #e0e0e0;
+        }
+
+        .tab-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ESTILO DAS TABELAS */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        tr:hover {
+            background-color: #e8f4f8;
+        }
+
+        .tag-emenda {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: bold;
+            margin-right: 4px;
+            margin-bottom: 4px;
+        }
+
+        /* CAIXAS DE ALERTA */
+        .alert {
+            background-color: #fff3cd;
+            border-left: 5px solid var(--warning-color);
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+
+        .alert-strong {
+            background-color: #f8d7da;
+            border-left: 5px solid var(--danger-color);
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+
+        .alert-info {
+            background-color: #d1ecf1;
+            border-left: 5px solid var(--secondary-color);
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+
+        /* ESTILO DO TEXTO DO PROJETO ORIGINAL */
+        .text-block {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+        .text-block h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+
+        .text-block h4 {
+            color: var(--danger-color);
+            margin-bottom: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8em;
+            color: #7f8c8d;
+            border-top: 1px solid var(--border-color);
+            padding-top: 10px;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 768px) {
+            .tab-btn { flex: 1 1 100%; border-radius: 8px; border-bottom: 1px solid var(--border-color); margin-bottom: 5px; }
+            .tabs { border-bottom: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Análise Completa: PL 1024/2020</h1>
+    <div class="subtitle">Defesa das Atribuições dos Técnicos Industriais e Agrícolas</div>
+    
+    <div class="alliance-banner">
+        🤝 Luta Conjunta: Sistema CFT/CRTs (Técnicos Industriais) e CFTA (Técnicos Agrícolas)
+    </div>
+
+    <div class="alert-strong">
+        <strong>Atenção:</strong> O PL 1024/2020, como veio da Câmara, não cita os técnicos expressamente. O risco está na concessão de poderes ao Confea/Crea para "especificar" áreas privativas e anular atos de outros conselhos por meio de resoluções administrativas.
+    </div>
+
+    <!-- BOTÕES DE NAVEGAÇÃO -->
+    <div class="tabs">
+        <button class="tab-btn active" onclick="openTab(event, 'bloco1')">Bloco 1: Atribuições</button>
+        <button class="tab-btn" onclick="openTab(event, 'bloco2')">Bloco 2: Responsabilidade</button>
+        <button class="tab-btn" onclick="openTab(event, 'bloco3')">Bloco 3: Empresas</button>
+        <button class="tab-btn" onclick="openTab(event, 'bloco4')">Bloco 4: Lista de Emendas</button>
+        <button class="tab-btn" onclick="openTab(event, 'analise')">Análise do Projeto Original</button>
+        <button class="tab-btn" onclick="openTab(event, 'alerta')">Alerta CFT e CFTA</button>
+    </div>
+
+    <!-- CONTEÚDO DAS ABAS -->
+    
+    <!-- BLOCO 1 -->
+    <div id="bloco1" class="tab-content active">
+        <h2>Bloco 1: Atribuições e Reserva de Mercado</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Dispositivo do PL (Lei 5.194/66)</th>
+                    <th>O que o texto do PL diz (Risco para o Técnico)</th>
+                    <th>O que as Emendas propõem (Solução)</th>
+                    <th>Emendas Relacionadas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Art. 1º</strong><br>(Caracterização)</td>
+                    <td>Descreve a engenharia de forma ampla (infraestrutura, inovação, IA). O Crea pode usar isso para alegar que qualquer atividade técnica está abrangida.</td>
+                    <td>Insere parágrafo expresso: a caracterização <strong>não implica reserva de mercado</strong> e não sujeita profissionais de outros conselhos ao Crea.</td>
+                    <td><span class="tag-emenda">1</span> <span class="tag-emenda">10</span> <span class="tag-emenda">12</span> <span class="tag-emenda">17</span> <span class="tag-emenda">21</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 7º-A, § 1º</strong><br>(Poder de "especificar")</td>
+                    <td>Dá ao Confea o poder de <strong>"especificar"</strong> áreas privativas. O Crea pode, por resolução, declarar que a sua atividade técnica é exclusiva de engenheiro.</td>
+                    <td>Troca "especificar" por <strong>"detalhar"</strong>, limitando o Crea a apenas organizar o que a lei já diz, sem criar novas exclusividades.</td>
+                    <td><span class="tag-emenda">9</span> <span class="tag-emenda">13</span> <span class="tag-emenda">22</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 7º-A, § 2º</strong><br>(Critério de risco)</td>
+                    <td>Diz que é privativo o que expõe o usuário a "qualquer risco" pela ausência de formação superior. Como você é de nível técnico, isso te desqualifica.</td>
+                    <td>Exige que o risco decorra da <strong>"ausência de formação específica"</strong>. Como você tem formação técnica, o risco cai.</td>
+                    <td><span class="tag-emenda">13</span> <span class="tag-emenda">22</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 7º-A, § 5º</strong><br>(Anulação de atos)</td>
+                    <td>Dá ao Confea o poder de declarar <strong>"nulo de pleno direito"</strong> qualquer ato de outro conselho (como o seu CRT ou CFTA) que trate de competências.</td>
+                    <td><strong>Suprime</strong> o dispositivo. Retira o poder de veto do Crea sobre as resoluções do seu conselho.</td>
+                    <td><span class="tag-emenda">13</span> <span class="tag-emenda">22</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 6º, "e" e Art. 15</strong><br>(Exercício ilegal)</td>
+                    <td>Pode tornar "ilegal" o exercício de atividades por outros profissionais (ex: biólogos, técnicos) se o Crea achar que a atividade é de engenheiro.</td>
+                    <td><strong>Emenda 24</strong> ressalva que a nulidade e a ilegalidade não se aplicam a atribuições compartilhadas com outras profissões regulamentadas.</td>
+                    <td><span class="tag-emenda">24</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- BLOCO 2 -->
+    <div id="bloco2" class="tab-content">
+        <h2>Bloco 2: Responsabilidade Técnica e Fiscalização</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Dispositivo do PL (Lei 5.194/66)</th>
+                    <th>O que o texto do PL diz (Risco para o Técnico)</th>
+                    <th>O que as Emendas propõem (Solução)</th>
+                    <th>Emendas Relacionadas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Art. 8º</strong><br>(Exigência de registro)</td>
+                    <td>Exige registro no Crea para exercer as atividades do art. 7º. Pode ser interpretado como exigência de <strong>duplo registro</strong> (CRT/CFTA + Crea) para você.</td>
+                    <td>Insere ressalva: não se aplica a profissionais de outros conselhos. A 23 limita a exigência a atividades exercidas "exclusivamente no âmbito" da engenharia.</td>
+                    <td><span class="tag-emenda">8</span> <span class="tag-emenda">14</span> <span class="tag-emenda">23</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 20</strong><br>(Responsabilidade técnica)</td>
+                    <td>Dá ao Confea poder sobre partes de obras executadas por <strong>"outros profissionais"</strong> (você). O Crea pode tentar esvaziar sua autonomia.</td>
+                    <td>A responsabilidade é do conselho de vinculação. Se envolver conselhos distintos, exige <strong>resolução conjunta</strong> e preserva instrumentos já registrados.</td>
+                    <td><span class="tag-emenda">2</span> <span class="tag-emenda">6</span> <span class="tag-emenda">16</span> <span class="tag-emenda">18</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 24-A</strong><br>(Novo artigo)</td>
+                    <td><em>(Não existe no PL original)</em></td>
+                    <td><strong>Cria a "trava":</strong> Profissional ou empresa registrada em outro conselho pode atuar <strong>sem inscrição no Crea</strong>, salvo em atividades exclusivas. Reconhece o TRT e a CAT.</td>
+                    <td><span class="tag-emenda">3</span> <span class="tag-emenda">15</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 27, "c" e "g"</strong><br>(Poderes do Confea)</td>
+                    <td>Dá ao Confea poder de decidir em última instância e indicar cargos públicos que só engenheiros podem ocupar.</td>
+                    <td><strong>Emenda 24</strong> limita esse poder, exigindo respeito às atribuições compartilhadas e evitando que o Crea exclua outras categorias.</td>
+                    <td><span class="tag-emenda">24</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- BLOCO 3 -->
+    <div id="bloco3" class="tab-content">
+        <h2>Bloco 3: Empresas e Licitações</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Dispositivo do PL (Lei 5.194/66)</th>
+                    <th>O que o texto do PL diz (Risco para o Técnico)</th>
+                    <th>O que as Emendas propõem (Solução)</th>
+                    <th>Emendas Relacionadas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Art. 59 e 60</strong><br>(Pessoas jurídicas)</td>
+                    <td>Regras de registro de empresas. Risco de exigir registro <strong>simultâneo</strong> (Crea e CRT/CFTA) e dupla anuidade para a mesma atividade.</td>
+                    <td>Veda a duplicidade de registro, anuidade ou instrumento (ART/TRT) quando a atividade for compartilhada entre os conselhos.</td>
+                    <td><span class="tag-emenda">5</span> <span class="tag-emenda">19</span> <span class="tag-emenda">24</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Art. 69</strong><br>(Licitações)</td>
+                    <td>Trata da qualificação técnico-profissional. Editais podem exigir exclusivamente registro no Crea, excluindo você ou sua empresa do CRT/CFTA.</td>
+                    <td>Muda o texto para aceitar documentação do <strong>"conselho profissional competente"</strong>. Veda a exigência exclusiva de Crea, ART ou certidão.</td>
+                    <td><span class="tag-emenda">7</span> <span class="tag-emenda">24</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- BLOCO 4 -->
+    <div id="bloco4" class="tab-content">
+        <h2>Bloco 4: Listagem Geral das Emendas (1 a 26)</h2>
+        <p>Mapeamento detalhado e fiel de todas as emendas apresentadas ao PL 1024/2020, conforme os arquivos analisados.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 8%;">Nº</th>
+                    <th style="width: 22%;">Autor(a)</th>
+                    <th style="width: 70%;">Conteúdo e Dispositivo Alvo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>1</strong></td><td>Sen. Rogério Carvalho (PT-SE)</td><td>Altera Art. 1º. Acrescenta § 2º para dispor que a caracterização não implica reserva de mercado e não sujeita profissionais de outros conselhos à fiscalização do Crea.</td></tr>
+                <tr><td><strong>2</strong></td><td>Sen. Rogério Carvalho (PT-SE)</td><td>Altera Art. 20. Substitui o parágrafo único por §§ 1º e 2º, definindo a responsabilidade técnica pelo conselho de vinculação e exigindo resolução conjunta em conflitos.</td></tr>
+                <tr><td><strong>3</strong></td><td>Sen. Rogério Carvalho (PT-SE)</td><td>Acrescenta Art. 24-A. Estabelece que profissional/pessoa jurídica registrada em outro conselho pode exercer suas atividades sem inscrição no Crea (salvo atividades exclusivas). Reconhece a ART, TRT e CAT.</td></tr>
+                <tr><td><strong>4</strong></td><td>Sen. Rogério Carvalho (PT-SE)</td><td>Altera Art. 7º-A, § 3º. Explicita que o conflito de normas ocorre entre norma do Confea e de outro conselho, resolvido por resolução conjunta.</td></tr>
+                <tr><td><strong>5</strong></td><td>Sen. Rogério Carvalho (PT-SE)</td><td>Altera Arts. 59 e 60. Acrescenta § 6º ao art. 59 e altera o art. 60 para vedar duplo registro, dupla anuidade ou duplicidade de ART/TRT relativamente ao mesmo objeto.</td></tr>
+                <tr><td><strong>6</strong></td><td>Sen. Rogério Carvalho (PT-SE)</td><td><em>(Idêntica à Emenda 2)</em> Altera Art. 20 (Responsabilidade Técnica).</td></tr>
+                <tr><td><strong>7</strong></td><td>Sen. Rogério Carvalho (PT-SE)</td><td>Altera Art. 69. Estabelece que a qualificação técnico-profissional em licitações será comprovada por documentação do conselho profissional competente, vedando exigência exclusiva de registro no Crea.</td></tr>
+                <tr><td><strong>8</strong></td><td>Sen. Weverton (PDT-MA)</td><td>Altera Art. 8º, parágrafo único. Ressalva expressamente o direito de profissionais e empresas registrados em outros conselhos de exercer suas atribuições sem registro no Crea.</td></tr>
+                <tr><td><strong>9</strong></td><td>Sen. Weverton (PDT-MA)</td><td>Altera Art. 7º-A, § 1º. Substitui "especificará" por "detalhará" e veda declarar privativas atividades atribuídas a outras categorias.</td></tr>
+                <tr><td><strong>10</strong></td><td>Sen. Weverton (PDT-MA)</td><td>Altera Art. 1º, parágrafo único. Dá nova redação para dispor que a caracterização das profissões não cria reserva de mercado nem sujeita outras categorias à fiscalização dos Creas.</td></tr>
+                <tr><td><strong>11</strong></td><td>Sen. Weverton (PDT-MA)</td><td>Altera Art. 7º-A, § 3º. <em>(Idêntica à Emenda 4)</em> Ajusta a redação sobre conflito de normas entre Confea e outros conselhos.</td></tr>
+                <tr><td><strong>12</strong></td><td>Sen. Jader Barbalho (MDB-PA)</td><td>Altera Art. 1º. Acrescenta § 2º para dispor que a caracterização não implica exclusividade, nem reserva de mercado, e que outras categorias permanecem sujeitas exclusivamente à fiscalização de seus conselhos.</td></tr>
+                <tr><td><strong>13</strong></td><td>Sen. Jader Barbalho (MDB-PA)</td><td>Altera Art. 7º-A (§§ 1º, 1º-A, 2º, 4º) e suprime o § 5º. Muda "especificará" para "detalhará", exige formação específica para risco, preserva atribuições em caso de impasse e retira o poder de nulidade do Confea.</td></tr>
+                <tr><td><strong>14</strong></td><td>Sen. Jader Barbalho (MDB-PA)</td><td>Altera Art. 8º e parágrafo único (delimita exclusividade) e suprime a alínea "d" do inciso II do art. 3º (evita antinomia com a revogação do parágrafo único).</td></tr>
+                <tr><td><strong>15</strong></td><td>Sen. Weverton (PDT-MA)</td><td><em>(Idêntica à Emenda 3)</em> Acrescenta Art. 24-A. Cria a trava para profissionais de outros conselhos.</td></tr>
+                <tr><td><strong>16</strong></td><td>Sen. Weverton (PDT-MA)</td><td>Altera Art. 20. <em>(Variação da 2 e 6)</em> Suprime o parágrafo único e dá nova redação aos §§ 1º e 2º.</td></tr>
+                <tr><td><strong>17</strong></td><td>Sen. Weverton (PDT-MA)</td><td><em>(Idêntica à Emenda 1)</em> Altera Art. 1º. Veda reserva de mercado na caracterização das profissões.</td></tr>
+                <tr><td><strong>18</strong></td><td>Sen. Weverton (PDT-MA)</td><td><em>(Idêntica à Emenda 2 e 6)</em> Altera Art. 20. Define a responsabilidade técnica pelo conselho de vinculação.</td></tr>
+                <tr><td><strong>19</strong></td><td>Sen. Weverton (PDT-MA)</td><td><em>(Idêntica à Emenda 5)</em> Altera Arts. 59 e 60. Veda duplo registro de empresas.</td></tr>
+                <tr><td><strong>20</strong></td><td>Sen. Weverton (PDT-MA)</td><td><em>(Idêntica à Emenda 4)</em> Altera Art. 7º-A, § 3º. Ajusta redação sobre conflito de normas.</td></tr>
+                <tr><td><strong>21</strong></td><td>Sen. Vanderlan Cardoso (PSD-GO)</td><td>Altera Art. 1º, §§ 1º e 2º. Ressalva expressa para técnicos agrícolas e outras categorias, impedindo que o art. 1º seja usado para reserva de mercado.</td></tr>
+                <tr><td><strong>22</strong></td><td>Sen. Vanderlan Cardoso (PSD-GO)</td><td>Altera Art. 7º-A. <em>(Gêmea da 13)</em> Muda "especificará" para "detalhará", veda privatividade de outras categorias, exige formação específica para risco e cria regra de transição para impasses.</td></tr>
+                <tr><td><strong>23</strong></td><td>Sen. Vanderlan Cardoso (PSD-GO)</td><td>Altera Art. 8º e parágrafo único. <em>(Gêmea da 14)</em> Delimita as atividades exclusivas de engenheiros, ressalvando outros conselhos.</td></tr>
+                <tr><td><strong>24</strong></td><td>Sen. Weverton (PDT-MA)</td><td><strong>Varredura em 10 artigos:</strong> Altera arts. 6º (alínea "e"), 12, 15, 16, 27 (alíneas "c" e "g"), 59 (caput), 64-A, 69, 81-A e 82-A. Insere a expressão "respeitadas as atribuições compartilhadas com outras categorias" para impedir reserva de mercado e nulidade de contratos/atividades de outros profissionais.</td></tr>
+                <tr><td><strong>25</strong></td><td>Sen. Jader Barbalho (MDB-PA)</td><td><strong>Representação Política:</strong> Altera arts. 29 (caput e alíneas "c" a "e"), 30, 33, 37 (caput e alíneas "b" e "c"), e 62 (e §§). Suprime a alínea "f" do art. 29. Altera a composição do Confea e dos Creas para incluir representantes de geógrafos, meteorologistas e tecnólogos.</td></tr>
+                <tr><td><strong>26</strong></td><td>Sen. Jader Barbalho (MDB-PA)</td><td><strong>Designers e Geociências:</strong> Altera arts. 1º (§§ 1º a 3º), 2º-A, 26 (parágrafo único), 27 (alínea "n-A"), 29 (caput e alíneas "a", "c", "f"), 37 (caput) e 42. Inclui o Designer de Interiores e Ambientes (nível superior), geólogos, geógrafos e meteorologistas dentro do Sistema Confea/Crea com representação própria.</td></tr>
+            </tbody>
+        </table>
+        
+        <div class="alert alert-info">
+            <h3>Análise das Emendas 24, 25 e 26</h3>
+            <ul>
+                <li><strong>Emenda 24 (Weverton):</strong> É uma emenda de "faxina". Ela não muda o mérito das outras, mas tenta garantir que o texto final não deixe brechas para o Crea autuar biólogos, técnicos e outras categorias que compartilham áreas. É muito importante para blindar o texto.</li>
+                <li><strong>Emenda 25 (Jader):</strong> Foca na representação. Tenta corrigir uma distorção: a lei atual dá mais poder para engenheiros/agrônomos do que para geógrafos/meteorologistas. Não é o foco do técnico industrial, mas é uma disputa interna do sistema.</li>
+                <li><strong>Emenda 26 (Jader):</strong> É a mais perigosa para o técnico industrial. Ela quer incluir o "Designer de Interiores (nível superior)" como profissão da engenharia e ser fiscalizado pelo Crea. Isso pode criar mais um concorrente na área de edificações e projetos, que muitas vezes são campos de atuação de técnicos.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ANÁLISE DO PROJETO ORIGINAL -->
+    <div id="analise" class="tab-content">
+        <h2>Análise do Projeto Original: O "Frankenstein" da Engenharia</h2>
+        
+        <div class="text-block">
+            <h3>1. A Origem: O projeto original era outro</h3>
+            <p>O PL 1024/2020 nasceu em 2020, de autoria do Poder Executivo (governo Bolsonaro), com um objetivo bem específico: atualizar a Lei 5.194/1966, que regula engenheiros e engenheiros-agrônomos, principalmente para tratar de <strong>registro profissional, composição e funcionamento do sistema Confea/Crea</strong>.</p>
+            <p>O texto original não tinha a ambição de redesenhar o campo de atuação de outras profissões. A própria assessoria do CFT (seu conselho) reconhece que o texto inicial "tratava apenas de registro profissional, composição, eleições e funcionamento do antigo sistema".</p>
+            <p>O problema é que, ao longo de cinco anos de tramitação na Câmara (2020–2025), o projeto foi <strong>desfigurado</strong>. Recebeu substitutivos e emendas que não apenas atualizavam a lei, mas <strong>ampliaram o campo da engenharia</strong> e deram ao Confea poder para definir áreas privativas, inclusive sobre outras profissões. A Fisenge (Federação dos Sindicatos de Engenheiros) chamou o resultado de "Frankenstein".</p>
+        </div>
+
+        <div class="text-block">
+            <h3>2. O que ele se tornou (e por que isso te atinge)</h3>
+            <p>O texto que chegou ao Senado em 2026 tem dois problemas centrais para os Técnicos:</p>
+            
+            <h4>Problema A: O poder de "especificar" áreas privativas (Art. 7º-A)</h4>
+            <p>O projeto deu ao Confea a competência para "especificar" quais atividades são privativas dos profissionais registrados no Crea. Isso significa que o Conselho poderia, por meio de uma resolução interna (sem passar pelo Congresso), declarar que atividades que você exerce legalmente — manutenção, instalação, laudos técnicos na sua área — passariam a ser "exclusivas" de engenheiros.</p>
+            <p>O CFT foi categórico: <em>"O texto não cita os Técnicos Industriais nem a Lei nº 13.639/2018, mas alcança atividades que eles exercem com atribuições próprias"</em>.</p>
+
+            <h4>Problema B: A anulação de atos de outros conselhos (Art. 7º-A, § 5º)</h4>
+            <p>O texto permitia que o Confea declarasse "nulo de pleno direito" qualquer ato normativo de outro conselho (como o seu CRT ou o CFTA) que tratasse de competências dos engenheiros. Na prática, se o seu conselho editasse uma resolução garantindo suas atribuições, o Crea poderia simplesmente dizer que ela não valia nada.</p>
+        </div>
+
+        <div class="alert-strong">
+            <h3>3. O Veredito para o Técnico Industrial e Agrícola</h3>
+            <p>O projeto original, na sua essência, <strong>não era seu inimigo</strong>. Ele era irrelevante para você. Mas o texto que chegou ao Senado se tornou um inimigo por <strong>via transversa</strong>.</p>
+            <p>A Lei 13.639/2018 foi uma conquista do Congresso Nacional que retirou os técnicos industriais e agrícolas do guarda-chuva do Confea/Crea. O PL 1024/2020, como veio da Câmara, tenta reverter isso não pela porta da frente (dizendo "técnicos devem voltar ao Crea"), mas pela porta dos fundos: dando ao Crea o poder de definir, por conta própria, que as suas atividades são, na verdade, atividades de engenharia.</p>
+            <p>É por isso que a mobilização conjunta do CFT e do CFTA funcionou: eles entenderam que o problema não estava no texto explícito, mas no <strong>poder delegado</strong> ao Confea. E é por isso que as emendas que você me mostrou (especialmente as de Vanderlan Cardoso e Jader Barbalho) são essenciais: elas não apenas ressalvam os direitos dos técnicos, mas <strong>retiram do Confea o poder de criar reservas de mercado por resolução</strong>.</p>
+            <p><strong>Em resumo:</strong> o projeto original era uma atualização administrativa. O texto que chegou ao Senado é uma ameaça à sua autonomia profissional. A sua luta (e a do CFT/CFTA) é legítima e necessária.</p>
+        </div>
+    </div>
+
+    <!-- ALERTA CFT E CFTA -->
+    <div id="alerta" class="tab-content">
+        <h2>Alerta dos Conselhos: Mobilização Nacional</h2>
+        
+        <div class="alert-strong">
+            <strong>URGENTE:</strong> O PL 1024/2020 foi reincluído na pauta da Comissão de Constituição, Justiça e Cidadania (CCJ) do Senado Federal para o dia <strong>25 de novembro de 2026, às 9h</strong>. Tanto o CFT quanto o CFTA convocam suas categorias a participarem da sessão.
+        </div>
+
+        <div class="text-block">
+            <h3>1. A Aliança CFT e CFTA</h3>
+            <p>Os dois conselhos (Técnicos Industriais e Técnicos Agrícolas) estão atuando em conjunto. O CFTA publicou nota em 12/11/2026 e o CFT publicou nota em 23/11/2026. Ambos os documentos apontam para os mesmos riscos e pedem a aprovação das emendas saneadoras.</p>
+            <p>A Nota do CFTA focou no impacto para o campo (produtor rural, crédito agrícola, assistência técnica). A Nota do CFT focou na indústria (Nova Indústria Brasil, Custo Brasil, segurança jurídica). Juntos, eles cobrem toda a base econômica do país.</p>
+        </div>
+
+        <div class="text-block">
+            <h3>2. Os Argumentos Centrais (CFT e CFTA)</h3>
+            
+            <h4>Afronta à Nova Indústria Brasil (NIB) e à Educação</h4>
+            <p>O CFT argumenta que restringir os Técnicos Industriais vai na contramão da política industrial do governo, a Nova Indústria Brasil (NIB), que precisa de mão de obra técnica qualificada. O CFTA complementa dizendo que a reserva de mercado prejudica o setor que sustenta cerca de um quarto da economia brasileira (agronegócio).</p>
+
+            <h4>Reserva de Mercado e Custo Brasil</h4>
+            <p>Ambos acusam o projeto de criar uma "reserva de mercado de trabalho em favor dos engenheiros", o que aumentaria o "Custo Brasil", encareceria serviços técnicos essenciais e desestimularia investimentos. A insegurança jurídica gerada pela disputa entre conselhos estimularia a judicialização.</p>
+
+            <h4>Usurpação de Competência e "Superconselho"</h4>
+            <p>As notas são duras: acusam o Sistema Confea/Crea de tentar se tornar um "superconselho profissional", buscando "usurpar competências definidas em lei federal e submeter outra autarquia profissional à sua vontade normativa". O CFTA reforça que "o campo não aceita reserva de mercado" e que nenhum conselho pode ter autoridade sobre outro criado por lei.</p>
+        </div>
+
+        <div class="alert">
+            <h3>3. O Chamamento à Mobilização</h3>
+            <p>Ambos os conselhos conclamam os profissionais a acompanharem e participarem da reunião da CCJ:</p>
+            <ul>
+                <li><strong>Data:</strong> 25 de novembro de 2026 (quarta-feira)</li>
+                <li><strong>Horário:</strong> 9h</li>
+                <li><strong>Local:</strong> Senado Federal – Brasília/DF – Anexo II, Ala Senador Alexandre Costa, Plenário nº 3</li>
+            </ul>
+            <p>Além da presença física, eles incentivam o envio de manifestações aos parlamentares e a participação nos espaços institucionais de debate.</p>
+        </div>
+
+        <div class="alert-info">
+            <h3>4. Conclusão: O Que Isso Significa para Você</h3>
+            <p>A nota do CFT e a nota do CFTA são a prova de que a mobilização está funcionando. O PL foi retirado de pauta uma vez (em 10 de novembro), e a pressão dos conselhos foi decisiva. Agora, ele foi reincluído, e a batalha final será na CCJ.</p>
+            <p>O seu papel, como Técnico, é:</p>
+            <ul>
+                <li><strong>Pressionar os senadores</strong> (especialmente os da CCJ) a aprovar as emendas saneadoras (21, 22, 23, 24) e rejeitar o texto original.</li>
+                <li><strong>Divulgar as notas do CFT e do CFTA</strong> para colegas e entidades de classe.</li>
+                <li><strong>Participar da sessão</strong> (presencialmente ou acompanhando online) para mostrar força política.</li>
+            </ul>
+            <p>O argumento mais forte é o que os conselhos usam: <em>"O PL não nos tira direitos expressamente, mas dá ao Crea o poder de nos tirar por resolução. As emendas tiram esse poder do Crea e devolvem a segurança jurídica que a Lei 13.639/2018 nos garantiu."</em></p>
+        </div>
+    </div>
+
+    <div class="footer">
+        Documento gerado para fins de análise política e legislativa. <br>
+        Baseado nas Emendas ao PL 1024/2020, na Nota Pública do CFTA (12/11/2026) e na Nota Pública do CFT (23/11/2026).
+    </div>
+</div>
+
+<!-- SCRIPT PARA AS ABAS -->
+<script>
+    function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].style.display = "none";
+            tabcontent[i].classList.remove("active");
+        }
+
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+
+        document.getElementById(tabName).style.display = "block";
+        document.getElementById(tabName).classList.add("active");
+        evt.currentTarget.className += " active";
+    }
+</script>
+
+</body>
+</html>
